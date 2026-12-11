@@ -13,6 +13,6 @@ else:
 
 print(f'''
 A lista completa é: {num} 
-A lista dos pares é: {pares}
-A lista dos ímpares é: {impares}
+A quantidade de pares é: {len(pares)}
+A lista dos ímpares é: {len(impares)}
 ''')
